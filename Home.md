@@ -1,1 +1,1 @@
-Testing it
+Taking notes on development process
