@@ -13,7 +13,7 @@ const getApiBaseUrl = () => {
     return import.meta.env.VITE_API_BASE_URL || '<your-service.run.app>';
   }
   // Vite automatically made this false during development
-  return import.meta.env.VITE_API_BASE_URL || 'http://localhost:<your-back-end>';
+  return import.meta.env.VITE_API_BASE_URL || 'http://localhost:<your-back-end-port>';
 };
 ```
 2. TypeScript Interface
