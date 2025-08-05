@@ -4,7 +4,7 @@
 
 ### 2. Having a (`src/services/api.ts`):
 
-1. Config and env setup:
+#### 1. Config and env setup:
 
 ```src/services/api.ts
 const getApiBaseUrl = () => {
@@ -16,5 +16,10 @@ const getApiBaseUrl = () => {
   return import.meta.env.VITE_API_BASE_URL || 'http://localhost:<your-back-end-port>';
 };
 ```
-2. TypeScript Interface
-3. API Service Methods
+#### 2. TypeScript Interface
+#### 3. API Service Methods
+
+### 3. Create a database
+
+### 4. Have Clerk linked to the database.
+
