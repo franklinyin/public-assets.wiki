@@ -19,7 +19,11 @@ const getApiBaseUrl = () => {
 #### 2. TypeScript Interface
 #### 3. API Service Methods
 
+---
+
 ### 3. Create a database
+
+---
 
 ### 4. Have Clerk linked to the database.
 
