@@ -21,7 +21,14 @@ const getApiBaseUrl = () => {
 
 ---
 
-### 3. Create a database
+### 3a. Create a database
+
+#### 1. Go the Instances and Select the one.
+
+#### 2. Go to Database and Create a new one.
+
+
+### 3b. Using existing ones
 
 ---
 
