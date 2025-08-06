@@ -16,6 +16,9 @@ const getApiBaseUrl = () => {
   return import.meta.env.VITE_API_BASE_URL || 'http://localhost:<your-back-end-port>';
 };
 ```
+
+Feels like only essential when you rely beyond database interaction. 
+
 #### 2. TypeScript Interface
 #### 3. API Service Methods
 
@@ -128,9 +131,7 @@ if (existingUser) {
 1. **User signs in with Clerk** → Gets authenticated
 2. **System checks Google Cloud database** → Looks for user by email
 3. **If user exists in database** → Uses that user (with their role from database)
-4. **If user doesn't exist in database** → Only then checks the predefined `SYSTEM_USERS` list
-5. **If in predefined list** → Creates new user in database
-6. **If not in predefined list** → Access denied
+4. **If user doesn't exist in database** → Access denied
 
 ## **Database Integration**
 
