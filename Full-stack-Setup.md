@@ -59,10 +59,8 @@ createRoot(document.getElementById('root')!).render(
 );
 ```
 
-Configuration (`src/lib/clerk.ts`):
+Configuration:
 - Defines the Clerk publishable key from environment variables
-- Sets up predefined system users with their roles
-- Configures UI appearance (blue theme, etc.)
 
 
 
