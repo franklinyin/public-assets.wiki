@@ -121,15 +121,6 @@ if (existingUser) {
     setLoading(false);
     return;
   }
-
-  // Create new user in the system
-  const newUserData = {
-    email: email,
-    name: systemUserConfig.name,
-    role: systemUserConfig.role,
-    clerk_user_id: clerkUser.id,
-    is_active: true,
-  };
 ```
 
 ## **So the Real Flow Is:**
@@ -150,7 +141,7 @@ app.get('/api/users/by-email/:email', async (req, res) => {
   try {
     const { email } = req.params;
     const result = await pool.query(
-      'SELECT id, name, role, email, clerk_user_id, is_active, created_at, updated_at FROM users WHERE email = $1',
+      'SELECT id, name, email FROM users WHERE email = $1',
       [email]
     );
     
