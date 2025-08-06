@@ -17,7 +17,7 @@ const getApiBaseUrl = () => {
 };
 ```
 
-Feels like only essential when you rely beyond database interaction. 
+Only essential when you rely beyond database interaction; cuz you don't need a local backend as your dB must be remote.
 
 #### 2. TypeScript Interface
 #### 3. API Service Methods
