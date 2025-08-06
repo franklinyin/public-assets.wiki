@@ -38,12 +38,25 @@ const getApiBaseUrl = () => {
 
 #### 1. Clerk Setup & Configuration
 
+Installation needed:
+
+```bash
+npm install @clerk/clerk-react
+```
+
 Clerk Provider Setup (`src/main.tsx`):
-```12:15:src/main.tsx
-<ClerkProvider 
-  publishableKey={CLERK_CONFIG.publishableKey}
-  appearance={CLERK_CONFIG.appearance}
->
+```
+import { ClerkProvider } from '@clerk/clerk-react';
+
+const clerkPubKey = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY;
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <ClerkProvider publishableKey={clerkPubKey}>
+      <App />
+    </ClerkProvider>
+  </StrictMode>
+);
 ```
 
 Configuration (`src/lib/clerk.ts`):
