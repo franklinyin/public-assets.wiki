@@ -35,7 +35,16 @@ Only essential when you rely beyond database interaction; cuz you don't need a l
 
 ---
 
-### **4. Have Clerk linked to the database.**
+
+### **4. Have an api through node**
+
+```javascript
+<header>
+
+<app.listen>
+```
+
+### **5. Have Clerk linked to the database.**
 
 
 
